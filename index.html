@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<video id="video" width="800" controls>
+  <source src="video1.mp4" type="video/mp4">
+</video>
+
+<br><br>
+
+<button id="part2" style="display:none;">
+  Play Part 2
+</button>
+
+<script>
+const video = document.getElementById('video');
+const button = document.getElementById('part2');
+
+video.onended = function() {
+  button.style.display = 'block';
+};
+
+button.onclick = function() {
+  video.src = 'video2.mp4';
+  video.play();
+  button.style.display = 'none';
+};
+</script>
+
+</body>
+</html>
